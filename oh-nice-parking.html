@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,400;0,600;0,800;1,500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    width: 2480px;
+    height: 3508px;
+    background: #ffffff;
+    font-family: 'Archivo', sans-serif;
+  }
+
+  .page {
+    width: 2480px;
+    height: 3508px;
+    padding: 150px;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* thin amber frame — minimal ink */
+  .frame {
+    position: absolute;
+    inset: 80px;
+    border: 12px solid #e0a800;
+    border-radius: 30px;
+  }
+  .frame::before {
+    content: "";
+    position: absolute;
+    inset: 24px;
+    border: 3px solid rgba(224,168,0,0.45);
+    border-radius: 16px;
+  }
+
+  /* small corner caution chevrons (outline only) */
+  .corner {
+    position: absolute;
+    width: 220px;
+    height: 60px;
+    background: repeating-linear-gradient(45deg, #e0a800 0 40px, #ffffff 40px 80px);
+  }
+  .corner.tl { top: 80px;  left: 80px;  border-radius: 30px 0 0 0; }
+  .corner.br { bottom: 80px; right: 80px; border-radius: 0 0 30px 0; transform: rotate(180deg); }
+
+  .content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 160px;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    border: 6px solid #1c1b1a;
+    color: #1c1b1a;
+    font-weight: 800;
+    font-size: 70px;
+    letter-spacing: 14px;
+    padding: 22px 52px;
+    border-radius: 18px;
+    margin-bottom: 90px;
+  }
+
+  .headline {
+    font-family: 'Archivo Black', sans-serif;
+    color: #1c1b1a;
+    font-size: 340px;
+    line-height: 0.92;
+    letter-spacing: -6px;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+  }
+  .headline .amber { color: #e0a800; }
+
+  .subhead {
+    color: #444039;
+    font-size: 100px;
+    font-weight: 800;
+    font-style: italic;
+    margin-bottom: 120px;
+  }
+
+  .body {
+    color: #2a2824;
+    font-size: 84px;
+    line-height: 1.32;
+    font-weight: 400;
+    max-width: 1700px;
+    margin-bottom: 70px;
+  }
+  .body b { color: #b88600; font-weight: 800; }
+  .body i { color: #1c1b1a; font-style: italic; }
+
+  .body .second {
+    margin-top: 56px;
+    font-weight: 600;
+    font-style: italic;
+    color: #1c1b1a;
+  }
+
+  /* punchline: outlined, not filled — saves ink */
+  .punchline {
+    margin-top: 40px;
+    font-family: 'Archivo Black', sans-serif;
+    color: #1c1b1a;
+    border: 10px solid #e0a800;
+    font-size: 96px;
+    padding: 38px 80px;
+    border-radius: 24px;
+    transform: rotate(-2deg);
+    white-space: nowrap;
+  }
+
+  .fineprint {
+    position: absolute;
+    bottom: 190px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1900px;
+    text-align: center;
+    color: #8a857c;
+    font-size: 46px;
+    line-height: 1.4;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="frame"></div>
+    <div class="corner tl"></div>
+    <div class="corner br"></div>
+
+    <div class="content">
+      <div class="eyebrow">★ ☆ ☆ ☆ ☆&nbsp;&nbsp;PARKING REVIEW</div>
+
+      <div class="headline">Oh.<br>Nice<br><span class="amber">Parking.</span></div>
+
+      <div class="subhead">Right across my driveway. Bold choice.</div>
+
+      <div class="body">
+        This is a <b>driveway</b>. As in, the strip of tarmac I use to <i>drive</i>
+        in and out &mdash; a thrilling daily ritual that requires this exact spot,
+        the one you&rsquo;re currently parked across, to be gloriously empty.
+        <div class="second">I&rsquo;d genuinely love to leave my house today. Wild, I know.</div>
+      </div>
+
+      <div class="punchline">Kindly move it, legend.&nbsp;&#128663;&#128168;</div>
+    </div>
+
+    <div class="fineprint">
+      Vehicles left blocking this driveway may be photographed, sighed at dramatically,
+      and reviewed publicly. Would not let park again.
+    </div>
+  </div>
+</body>
+</html>
